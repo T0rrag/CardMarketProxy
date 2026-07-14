@@ -13,7 +13,7 @@ WORKDIR /app
 ENV NODE_ENV="production"
 
 
-# Throw-away build stage to reduce size of final image
+# Throw-away build stage to reduce size of final imag
 FROM base AS build
 
 # Install packages needed to build node modules
